@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    width: 900px;
+    height: 500px;
+    border-radius: 10px;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+}
+.text{
+   color: black;
+}
+.text h1{
+    margin-bottom: 15px;
+}
+.text p{
+    margin-bottom: 50px;
+    color: rgb(0, 0, 0);
+}
+.button{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+button{
+    width: 220px;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background-color: rgba(0, 0, 0, 0.26);
+    font-size: 18px;    
+}
